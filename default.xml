@@ -1,6 +1,6 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
-  <default revision="androidx-xr-compose-release" remote="aosp" />
+  <default revision="sparse-16816403-L71500030239571289" remote="aosp" />
   <project path="build/make" name="platform/build" revision="2fef1aeb52deb6a32d769eab1b0ffbe283ab4ea3" upstream="androidx-xr-compose-release" />
 
   
@@ -23,8 +23,8 @@
   <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="24a7e90629553667d2c1f5f748e5c5242790f7e5" upstream="androidx-xr-compose-release" />
 
   <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-xr-compose-release" />
-  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="06e99ccec0970f150f805a6d58f3a7154f094d6d" upstream="androidx-xr-compose-release" />
-  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="0be333a6cc045432abefe306d158cfba18bf87eb" upstream="androidx-xr-compose-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="d88fdf553027b236a709a59d7c1f0843c1ff3e2f" upstream="androidx-xr-compose-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="9940c58602ca226a7dec5352e8426dbec1f9faa6" upstream="androidx-xr-compose-release" />
   <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="a6d2cfdfc515b05334fc5404b4345158812e87a9" upstream="androidx-xr-compose-release" />
   <project path="prebuilts/androidx/credentials" name="platform/prebuilts/androidx/credentials" clone-depth="1" revision="2227c1c12461270de442204c01cff1c19298c01a" upstream="androidx-xr-compose-release" />
   <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-xr-compose-release" />
@@ -99,7 +99,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="cf06e612b15d86e7be32990aecfc6a110c6e6b1d" upstream="androidx-xr-compose-release">
+  <project path="frameworks/support" name="platform/frameworks/support" revision="91ba7fa9873f25adbb683ab593a4bfdc30a9ed4d" upstream="androidx-xr-compose-release">
     <linkfile src=".agents" dest=".agents" />
   </project>
   
