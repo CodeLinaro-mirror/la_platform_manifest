@@ -1,6 +1,6 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
-  <default revision="androidx-preference-release" remote="aosp" />
+  <default revision="sparse-16959360-L59700030241433056" remote="aosp" />
   <project path="build/make" name="platform/build" revision="d2a9296db1a4eed3a8cc97d1c23de69da4087b31" upstream="androidx-preference-release" />
 
   
@@ -100,7 +100,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="862e295f9e2f04902b56b044bfd36cf5d0e01bd4" upstream="androidx-preference-release">
+  <project path="frameworks/support" name="platform/frameworks/support" revision="a7e0b20bef6ab6d6148e428f5ddc04bc68963f21" upstream="androidx-preference-release">
     <linkfile src=".agents" dest=".agents" />
     <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
   </project>
