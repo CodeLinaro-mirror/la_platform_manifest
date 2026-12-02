@@ -1,7 +1,7 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-dynamicanimation-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="4a2e612cc6e638dbee639055871d5871bb5c9c1f" upstream="androidx-dynamicanimation-release" />
+  <project path="build/make" name="platform/build" revision="df83a5bf3e76e57aee6ea8b1f740cd41e39e5ae7" upstream="androidx-dynamicanimation-release" />
 
   
   
@@ -100,7 +100,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="f23d1c22069704a752baa844aa5fb07878710b0c" upstream="androidx-dynamicanimation-release">
+  <project path="frameworks/support" name="platform/frameworks/support" revision="e888df8414945f07f5d39536d33c6b8fb271b9d5" upstream="androidx-dynamicanimation-release">
     <linkfile src=".agents" dest=".agents" />
     <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
   </project>
