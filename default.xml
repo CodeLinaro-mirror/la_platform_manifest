@@ -1,7 +1,7 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-jetpad-test-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="45f5ee472d2276e5c09aaed04617d72c44608d6f" upstream="androidx-jetpad-test-release" />
+  <project path="build/make" name="platform/build" revision="c02167cff5f3d061617302a82b0e5128801996ae" upstream="androidx-jetpad-test-release" />
 
   
   
@@ -100,7 +100,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="76116f46f0cdbab072607b38183fb17cdc9ce1e4" upstream="androidx-jetpad-test-release">
+  <project path="frameworks/support" name="platform/frameworks/support" revision="4c14c05f86f98107c9b5c56db5df1412258c0f9b" upstream="androidx-jetpad-test-release">
     <linkfile src=".agents" dest=".agents" />
     <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
   </project>
