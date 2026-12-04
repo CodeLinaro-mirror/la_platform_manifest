@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/"/>
-  <default revision="refs/tags/studio-2026.2.3-alpha01" remote="aosp" sync-j="4"/>
-  <superproject name="platform/superproject" remote="aosp" revision="studio-2026.2.3-alpha01"/>
+  <default revision="refs/tags/studio-2026.2.3-rc02" remote="aosp" sync-j="4"/>
+  <superproject name="platform/superproject" remote="aosp" revision="studio-2026.2.3-rc02"/>
   <contactinfo bugurl="go/repo-bug"/>
   <project path="build/bazel" name="platform/build/bazel"/>
   <project path="external/android/system/logging" name="platform/system/logging" clone-depth="1"/>
@@ -36,6 +36,7 @@
   <project path="prebuilts/tools" name="platform/prebuilts/tools" clone-depth="1"/>
   <project path="tools/adt/idea" name="platform/tools/adt/idea"/>
   <project path="tools/vendor/ggml-org/llama.cpp" name="platform/external/ggml-org/llama.cpp"/>
+  <project path="tools/vendor/kkkev/jj-idea" name="platform/external/kkkev/jj-idea"/>
   <project path="tools/analytics-library" name="platform/tools/analytics-library"/>
   <project path="tools/apksig" name="platform/tools/apksig"/>
   <project path="tools/apkzlib" name="platform/tools/apkzlib"/>
@@ -71,6 +72,7 @@
   <project path="tools/gradle" name="platform/tools/gradle"/>
   <project path="tools/gradle-recipes" name="platform/tools/gradle-recipes"/>
   <project path="tools/idea" name="platform/tools/idea"/>
+  <project path="tools/lightbuild" name="platform/tools/lightbuild"/>
   <project path="tools/repohooks" name="platform/tools/repohooks"/>
   <project path="tools/studio/google/cloud/testing" name="platform/tools/studio/google/cloud/testing"/>
   <project path="tools/vendor/modelcontextprotocol/kotlin-sdk" name="platform/external/modelcontextprotocol/kotlin-sdk"/>
