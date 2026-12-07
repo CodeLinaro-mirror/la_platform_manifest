@@ -1,7 +1,7 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-coordinatorlayout-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="a1a292ae09964870ed4398242ccab8193665b7c7" upstream="androidx-coordinatorlayout-release" />
+  <project path="build/make" name="platform/build" revision="ad8566dfc54d3a504c5c65ba6cfaed683448f208" upstream="androidx-coordinatorlayout-release" />
 
   
   
@@ -100,7 +100,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="a886bee01ce1e0f9dc37ffadfc1ec714afe432d6" upstream="androidx-coordinatorlayout-release">
+  <project path="frameworks/support" name="platform/frameworks/support" revision="8d770602fecefb59e89406f6b328c95d5819c750" upstream="androidx-coordinatorlayout-release">
     <linkfile src=".agents" dest=".agents" />
     <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
   </project>
