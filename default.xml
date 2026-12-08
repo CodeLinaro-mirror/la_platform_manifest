@@ -5,7 +5,7 @@
 
   <contactinfo bugurl="go/repo-bug" />
   
-  <project path="build/make" name="platform/build" revision="50f943d69c3e2954f756c4f59609140bd3d1b164" groups="pdk" upstream="android14-tests-release">
+  <project path="build/make" name="platform/build" revision="ed483c119c8505aa08a6d1b369eaa4cab30e2292" groups="pdk" upstream="android14-tests-release">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +29,7 @@
   <project path="bionic" name="platform/bionic" revision="23c0c820f36aff787d5d59dd9e7ba482406bf914" groups="pdk" upstream="android14-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="2e6ff7bc40063d38fc5478389a47c0fafba20bfd" upstream="android14-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" revision="19c0d0b5c76227059f54661da3aa0ff55aabd4ec" groups="vts,pdk" upstream="android14-tests-release" />
-  <project path="cts" name="platform/cts" revision="c7f438e432d09149624b96b79fdf157b88e5e5db" groups="cts,pdk-cw-fs,pdk-fs" upstream="android14-tests-release" />
+  <project path="cts" name="platform/cts" revision="0727e65408833bd684997f71626b2225780943e8" groups="cts,pdk-cw-fs,pdk-fs" upstream="android14-tests-release" />
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="6c0277420f8f448108ef9e85ed86df0eda9d4359" upstream="android14-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="c0d9d3fbe0be18982d57fd5e3c0fa59803157c9b" upstream="android14-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android14-tests-release" />
@@ -161,7 +161,7 @@
   <project path="external/compiler-rt" name="platform/external/compiler-rt" groups="pdk" revision="2e4ef497c74a2a2de08cd8dfeadd24167f50a9d6" upstream="android14-tests-release" />
   <project path="external/ComputeLibrary" name="platform/external/ComputeLibrary" groups="pdk-lassen,pdk-gs-arm" revision="5e63e0232fe7426f10e5982bd4005d706f1beea2" upstream="android14-tests-release" />
   <project path="external/connectedappssdk" name="platform/external/connectedappssdk" revision="6149d266910d96ec0395bdb12038baa80dfe3a3d" groups="pdk" upstream="android14-tests-release" />
-  <project path="external/conscrypt" name="platform/external/conscrypt" revision="7e2f0f2f61eb7e769e3f6fbe4c0462503767f5d6" groups="pdk" upstream="android14-tests-release" />
+  <project path="external/conscrypt" name="platform/external/conscrypt" revision="781e9fc265915d622bc916dbacb54e97ed580e35" groups="pdk" upstream="android14-tests-release" />
   <project path="external/cpu_features" name="platform/external/cpu_features" groups="pdk" revision="1dedb9ec071aa599ae0c4ae3e300bf2e776b25e5" upstream="android14-tests-release" />
   <project path="external/cpuinfo" name="platform/external/cpuinfo" groups="pdk" revision="44d0d4282252025ec864c22bae3de09fd8972c6f" upstream="android14-tests-release" />
   <project path="external/crcalc" name="platform/external/crcalc" groups="pdk" revision="a164e4c8ceb68d2ed98bfa4453ac24556007d537" upstream="android14-tests-release" />
@@ -1220,7 +1220,7 @@
   <project path="test/vts" name="platform/test/vts" revision="a89e1196258ad4156640a2c48101ade94174d2af" groups="vts,pdk" upstream="android14-tests-release" />
   <project path="test/vts-testcase/hal" name="platform/test/vts-testcase/hal" revision="4cf94915bfa6d6840d46050f6f0e3cdf340a422c" groups="vts,pdk" upstream="android14-tests-release" />
   <project path="test/vts-testcase/hal-trace" name="platform/test/vts-testcase/hal-trace" revision="2695892568f8fade958ec0ec172df8f295ae4112" groups="vts,pdk" upstream="android14-tests-release" />
-  <project path="test/vts-testcase/kernel" name="platform/test/vts-testcase/kernel" revision="bbc209048977894d9133cb04c63a1a9ba47a780c" groups="vts,pdk" upstream="android14-tests-release" />
+  <project path="test/vts-testcase/kernel" name="platform/test/vts-testcase/kernel" revision="4a5b13df7e64ba501d01fcc488ea5782367b6388" groups="vts,pdk" upstream="android14-tests-release" />
   <project path="test/vts-testcase/nbu" name="platform/test/vts-testcase/nbu" revision="72a3bd47e665633df281314fd6be8b3e7d642f2a" groups="vts,projectarch,pdk" upstream="android14-tests-release" />
   <project path="test/vts-testcase/performance" name="platform/test/vts-testcase/performance" revision="d4f41f5f11dfa5068e532df4821159861aa5526c" groups="vts,projectarch,pdk" upstream="android14-tests-release" />
   <project path="test/vts-testcase/security" name="platform/test/vts-testcase/security" revision="5de6b992ca4a80b381c8a5dced4debceb8034035" groups="vts,projectarch,pdk" upstream="android14-tests-release" />
@@ -1236,7 +1236,7 @@
   <project path="tools/asuite" name="platform/tools/asuite" revision="d30d58cc26280aa97b5c5499c4d712a59f3a8852" groups="pdk" upstream="android14-tests-release" />
   <project path="tools/carrier_settings" name="platform/tools/carrier_settings" groups="tools" revision="bee28ce92a9f75365b91a900caf29192295fc491" upstream="android14-tests-release" />
   <project path="tools/currysrc" name="platform/tools/currysrc" groups="pdk" revision="5819393ca04902c8fea8f07062d7e38f76aa36c5" upstream="android14-tests-release" />
-  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" revision="b088a8c2fbc11a0bee8a6324d8b56a3b480448df" groups="pdk,tools" upstream="android14-tests-release" />
+  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" revision="5a928fa677907a5fde995ed9ee884527f7c265e9" groups="pdk,tools" upstream="android14-tests-release" />
   <project path="tools/dexter" name="platform/tools/dexter" groups="tools,pdk-fs" revision="ae4452780bda9de852cff261badd399708da031f" upstream="android14-tests-release" />
   <project path="tools/doc_generation" name="platform/tools/doc_generation" groups="tools,pdk" revision="401b6b1e1a23ac90d71ff5b739e8381178efdda0" upstream="android14-tests-release" />
   <project path="tools/external_updater" name="platform/tools/external_updater" groups="tools" revision="34305064144cbca787310c753c85d72afdcc1713" upstream="android14-tests-release" />
@@ -1253,7 +1253,7 @@
   <project path="tools/test/mobly_extensions" name="platform/tools/test/mobly_extensions" groups="pdk" revision="871d8de65b50510e3c0001764f33529d5d5f5dca" upstream="android14-tests-release" />
   <project path="tools/test/mobly_snippets" name="platform/tools/test/mobly_snippets" groups="pdk" revision="6ea45c1608f8b7b255f323c2da807cd6681cc6cb" upstream="android14-tests-release" />
   <project path="tools/test/openhst" name="platform/tools/test/openhst" groups="tools" revision="9b5b8bd306d3d4aa61d6e1ffa4dc6f19fd4e412e" upstream="android14-tests-release" />
-  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="4adba4952609bf95841b995651e7a7a684dd46dd" groups="pdk,tradefed" clone-depth="1" upstream="android14-tests-release" />
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="933a1261122ae0bedcbcbe4f1ae70482f3898862" groups="pdk,tradefed" clone-depth="1" upstream="android14-tests-release" />
   <project path="tools/treble" name="platform/tools/treble" groups="tools,pdk" revision="bbc410a8f74311eab22c3497b591eed89e9a4eda" upstream="android14-tests-release" />
   <project path="tools/trebuchet" name="platform/tools/trebuchet" groups="tools,cts,pdk,pdk-cw-fs,pdk-fs" revision="53a3443be6cb92b68ca7c0c3a52c372f123e6211" upstream="android14-tests-release" />
   
