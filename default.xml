@@ -4,7 +4,7 @@
   <default revision="android15-tests-release" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
-  <project path="build/make" name="platform/build" groups="pdk" revision="811bcc497161d07142fbb435aa955656389d758e" upstream="android15-tests-release">
+  <project path="build/make" name="platform/build" groups="pdk" revision="3b4d6c9b2275c23c23fb250ddddbb9243a760f50" upstream="android15-tests-release">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +29,7 @@
   <project path="bootable/deprecated-ota" name="platform/bootable/deprecated-ota" groups="pdk-cw" revision="951a7b93163bf46c424554a82dfb222b76d2e652" upstream="android15-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="4f2b04b79a563e8f0fc7b3c0aec99ffaf9dc0afe" upstream="android15-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" groups="vts,pdk" revision="b6a3e20b77261718b70e0b4070c75aa82fef6262" upstream="android15-tests-release" />
-  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="ef380db0d03bb3c780165af73144d34c906dcd1b" upstream="android15-tests-release" />
+  <project path="cts" name="platform/cts" groups="cts,pdk-cw-fs,pdk-fs" revision="a141489452efd9b654a54750de404da516886305" upstream="android15-tests-release" />
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="055d459012065f78d96b68be8421640240ddf631" upstream="android15-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="f67ba0ed7047fa4b1981f652100094642d097724" upstream="android15-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android15-tests-release" />
@@ -164,7 +164,7 @@
   <project path="external/compiler-rt" name="platform/external/compiler-rt" groups="pdk" revision="bbd7cfe213ffa109e98ea8621f66c85f8ed95949" upstream="android15-tests-release" />
   <project path="external/ComputeLibrary" name="platform/external/ComputeLibrary" groups="pdk-lassen,pdk-gs-arm" revision="943f039b153b795f15baf0344dfbdff8e134fb26" upstream="android15-tests-release" />
   <project path="external/connectedappssdk" name="platform/external/connectedappssdk" groups="pdk" revision="ac09cd3299ca5d435a116223d305d5333795e89e" upstream="android15-tests-release" />
-  <project path="external/conscrypt" name="platform/external/conscrypt" groups="pdk" revision="1b32bbd2ccdae52b71af861c90db09fc985a2af3" upstream="android15-tests-release" />
+  <project path="external/conscrypt" name="platform/external/conscrypt" groups="pdk" revision="45875fa90a7e07a61526b6ef5ae31c42c0b13f76" upstream="android15-tests-release" />
   <project path="external/cpu_features" name="platform/external/cpu_features" groups="pdk" revision="eca53ba6d2e951e174b64682eaf56a36b8204c89" upstream="android15-tests-release" />
   <project path="external/cpuinfo" name="platform/external/cpuinfo" groups="pdk" revision="8b7f948aaf41abb32f7afb8fd45d6a9edced63e7" upstream="android15-tests-release" />
   <project path="external/crcalc" name="platform/external/crcalc" groups="pdk" revision="a164e4c8ceb68d2ed98bfa4453ac24556007d537" upstream="android15-tests-release" />
@@ -1156,7 +1156,7 @@
   <project path="packages/modules/HealthFitness" name="platform/packages/modules/HealthFitness" groups="pdk-cw-fs,pdk-fs" revision="9fbb6b532dcff83122ed1f2755348e7b67653f6a" upstream="android15-tests-release" />
   <project path="packages/modules/ImsMedia" name="platform/packages/modules/ImsMedia" groups="pdk" revision="f6ffe4612d6ca0db7d406afc460cc07c81beb188" upstream="android15-tests-release" />
   <project path="packages/modules/IntentResolver" name="platform/packages/modules/IntentResolver" groups="pdk,sysui-studio" revision="8d6c627a3cde9a5c2d50928be8c1b0841c9a8f60" upstream="android15-tests-release" />
-  <project path="packages/modules/IPsec" name="platform/packages/modules/IPsec" groups="pdk" revision="82c2d22e1a42797c8c18bd3f48c480071c74bcd4" upstream="android15-tests-release" />
+  <project path="packages/modules/IPsec" name="platform/packages/modules/IPsec" groups="pdk" revision="6b17bbcb3386b5d71b0feebfa07e2ea7b9eddb2f" upstream="android15-tests-release" />
   <project path="packages/modules/DnsResolver" name="platform/packages/modules/DnsResolver" groups="pdk-cw-fs,pdk-fs" revision="5f5d7bd759d7f60e4fc21024534e6a21a556e80f" upstream="android15-tests-release" />
   <project path="packages/modules/Media" name="platform/packages/modules/Media" groups="pdk" revision="e41e61328e0632c108ebc81e75e3187227933560" upstream="android15-tests-release" />
   <project path="packages/modules/ModuleMetadata" name="platform/packages/modules/ModuleMetadata" groups="pdk" revision="6401c153e0e9dcc54d99995abe7f5efc65d90f73" upstream="android15-tests-release" />
@@ -1350,7 +1350,7 @@
   <project path="tools/asuite" name="platform/tools/asuite" groups="pdk" revision="81eb4a2ac4d08c70bef69635ebead7f26158a112" upstream="android15-tests-release" />
   <project path="tools/carrier_settings" name="platform/tools/carrier_settings" groups="tools" revision="4eb4a1dad83637200eb2aada232b536706613665" upstream="android15-tests-release" />
   <project path="tools/currysrc" name="platform/tools/currysrc" groups="pdk" revision="5819393ca04902c8fea8f07062d7e38f76aa36c5" upstream="android15-tests-release" />
-  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" groups="pdk,tools" revision="d05bc30a9a2fad1e5a7dbde487556824d603a7f2" upstream="android15-tests-release" />
+  <project path="tools/deviceinfra/prebuilts" name="platform/tools/deviceinfra/prebuilts" groups="pdk,tools" revision="d80889a8f3a67a94bd191d868dae634b4787737c" upstream="android15-tests-release" />
   <project path="tools/dexter" name="platform/tools/dexter" groups="tools,pdk-cw-fs,pdk-fs" revision="27695d3ceda1808b49cdc4aa1d5ed636e56871fa" upstream="android15-tests-release" />
   <project path="tools/doc_generation" name="platform/tools/doc_generation" groups="tools,pdk" revision="a17cc37541597fbb02676bbda5afcc2b1077cbf7" upstream="android15-tests-release" />
   <project path="tools/external_updater" name="platform/tools/external_updater" groups="tools" revision="4cb92fdf950088feb6a4efcc932a2a235557a4b5" upstream="android15-tests-release" />
@@ -1368,7 +1368,7 @@
   <project path="tools/test/mobly_extensions" name="platform/tools/test/mobly_extensions" groups="pdk" revision="050b47820173185eba555d2edf09a17334e375a9" upstream="android15-tests-release" />
   <project path="tools/test/mobly_snippets" name="platform/tools/test/mobly_snippets" groups="pdk" revision="cd87a9cf11be58c4fc17af8d0ab14281c46c14ed" upstream="android15-tests-release" />
   <project path="tools/test/openhst" name="platform/tools/test/openhst" groups="tools" revision="1b5ad3e9ba5b82967bb9bfd2e63efc075ef3df75" upstream="android15-tests-release" />
-  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" groups="pdk,tradefed" clone-depth="1" revision="782a7999bf36244f786f045ef2639eb7e28000c2" upstream="android15-tests-release" />
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" groups="pdk,tradefed" clone-depth="1" revision="daaf0cf66c2b0772f1d25aa6bdb0e5af9fa24aed" upstream="android15-tests-release" />
   <project path="tools/treble" name="platform/tools/treble" groups="tools,pdk" revision="d15b469cdcbd79b625066924477fe9d314f1f349" upstream="android15-tests-release" />
   <project path="tools/trebuchet" name="platform/tools/trebuchet" groups="tools,cts,pdk,pdk-cw-fs,pdk-fs" revision="14e85d58461740d86077d268c623249077d8ae09" upstream="android15-tests-release" />
   <project path="trusty/device/arm/generic-arm64" name="trusty/device/arm/generic-arm64" groups="trusty" revision="f49beacbb089828255d293f34d7a0f64fa7623a5" upstream="android15-tests-release" />
