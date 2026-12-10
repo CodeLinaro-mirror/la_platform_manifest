@@ -1,7 +1,7 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-fragment-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="3e47778582dce26926a22cb2105933a8a78556dd" upstream="androidx-fragment-release" />
+  <project path="build/make" name="platform/build" revision="d84621a1ff7d0ca66cbc7e4a426bb5b1a4902259" upstream="androidx-fragment-release" />
 
   
   
@@ -99,7 +99,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="c7972964157bfe3513d2a89b1cc14205d132148a" upstream="androidx-fragment-release" />
+  <project path="frameworks/support" name="platform/frameworks/support" revision="c2bc6f4348d2920d9ec8c7366a9bcb61935e611c" upstream="androidx-fragment-release" />
   
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
