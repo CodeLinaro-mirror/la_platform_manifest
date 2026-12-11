@@ -1,7 +1,7 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-room-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="060fefe271878662830fbf5085c5fc1cd97f4b6c" upstream="androidx-room-release" />
+  <project path="build/make" name="platform/build" revision="a79034d22974546129a68730f8eb592a8dbff5ba" upstream="androidx-room-release" />
 
   
   
@@ -98,7 +98,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="b0fa397b49a0c6614fed04cec9dee0ec01f6b3a3" upstream="androidx-room-release" />
+  <project path="frameworks/support" name="platform/frameworks/support" revision="07488cd0923807dab8eac3846b6b4cdf492b46da" upstream="androidx-room-release" />
   
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
