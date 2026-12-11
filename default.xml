@@ -1,7 +1,7 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-car-app-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="a2040a61d872f5fe2d7ba0a4eaf99172ede2a71d" upstream="androidx-car-app-release" />
+  <project path="build/make" name="platform/build" revision="8f531b29c7a6c539cdf6ac664c628ece2734406b" upstream="androidx-car-app-release" />
 
   
   
@@ -99,7 +99,7 @@
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="eae9dacb0c63a2b6bd7e781577d625ab229bbd8b" upstream="androidx-car-app-release" />
+  <project path="frameworks/support" name="platform/frameworks/support" revision="7d82e4ccb9b9220c6ef9c7a17e078385539dd559" upstream="androidx-car-app-release" />
   
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
