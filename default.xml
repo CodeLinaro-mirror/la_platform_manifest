@@ -4,7 +4,7 @@
   <default revision="android15-tests-release" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
-  <project path="build/make" name="platform/build" groups="pdk" revision="a02f15dec5ae11cfb8c2241343965b012a0ea6bd" upstream="android15-tests-release">
+  <project path="build/make" name="platform/build" groups="pdk" revision="bb3dfa679b908dae7925214d020845a5d2b71247" upstream="android15-tests-release">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -1147,7 +1147,7 @@
   <project path="packages/modules/CellBroadcastService" name="platform/packages/modules/CellBroadcastService" groups="pdk" revision="c138d8f1de511d431588c47c8631f14d3fb336b8" upstream="android15-tests-release" />
   <project path="packages/modules/common" name="platform/packages/modules/common" groups="pdk-cw-fs,pdk-fs" revision="8d271360230cb13db97d5479fdc23124ce7e53bc" upstream="android15-tests-release" />
   <project path="packages/modules/ConfigInfrastructure" name="platform/packages/modules/ConfigInfrastructure" groups="pdk-cw-fs,pdk-fs" revision="8f4f2d21c814c5a41e375bafff8584162eeb7fbd" upstream="android15-tests-release" />
-  <project path="packages/modules/Connectivity" name="platform/packages/modules/Connectivity" groups="pdk-cw-fs,pdk-fs" revision="598560af3a8031bc2867641a35f9c18ae0ab9172" upstream="android15-tests-release" />
+  <project path="packages/modules/Connectivity" name="platform/packages/modules/Connectivity" groups="pdk-cw-fs,pdk-fs" revision="9b7e9622c24f919f9590b7177a799ae4da9827d7" upstream="android15-tests-release" />
   <project path="packages/modules/CrashRecovery" name="platform/packages/modules/CrashRecovery" groups="pdk-cw-fs,pdk-fs" revision="23878eeb3e60f837551bb51b37e8e07a3f0a6034" upstream="android15-tests-release" />
   <project path="packages/modules/DeviceLock" name="platform/packages/modules/DeviceLock" groups="pdk-cw-fs,pdk-fs" revision="e6d243348cff36c309683ed8f0a51138d36eee8a" upstream="android15-tests-release" />
   <project path="packages/modules/ExtServices" name="platform/packages/modules/ExtServices" groups="pdk-cw-fs,pdk-fs" revision="6b16caf1df921e913f25bfebb23293f21affaa6c" upstream="android15-tests-release" />
