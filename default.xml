@@ -1,14 +1,14 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-jetpad-test-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="c02167cff5f3d061617302a82b0e5128801996ae" upstream="androidx-jetpad-test-release" />
+  <project path="build/make" name="platform/build" revision="5d3d564ee00ae931c90b4f56cf071411134874aa" upstream="androidx-jetpad-test-release" />
 
   
   
   <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-jetpad-test-release" />
   <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="ef66b33fb8225d651bfd26d9bce2937ef3c3117e" upstream="androidx-jetpad-test-release" />
-  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="8ef950bf50cd9ffe6dccbb93d90b4e777247c1bb" upstream="androidx-jetpad-test-release" />
-  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="e881dc6f9ffeb457f8e7ef26ba15e65b0419cc8d" upstream="androidx-jetpad-test-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="7c111f582f35e5bda4411a131cbdcc309b84bfb5" upstream="androidx-jetpad-test-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="1a960b67be384697b701f96cb21d362261eac887" upstream="androidx-jetpad-test-release" />
   <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="98af9af085a5bb14fc34370dfbc3d456c99f070c" upstream="androidx-jetpad-test-release" />
   <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="e6f9b59fce24094c961cfa0f88c145424f2bb709" upstream="androidx-jetpad-test-release" />
   <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="81768f5924003a6c9fc9f1df88d2103794b12605" upstream="androidx-jetpad-test-release" />
@@ -16,28 +16,28 @@
   <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="90d76844684cef40ef378f328a328b13b8893a1a" upstream="androidx-jetpad-test-release" />
 
   
-  <project path="external/compose-hero-benchmarks/pokedex-compose" name="platform/external/compose-hero-benchmarks/pokedex-compose" clone-depth="1" revision="b09433df23fd78910b14c2615e44f9abbb30ce07" upstream="androidx-jetpad-test-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-compose" name="platform/external/compose-hero-benchmarks/pokedex-compose" clone-depth="1" revision="cb5cbe7bcacd737579aba4f43ba6c060963ca065" upstream="androidx-jetpad-test-release" />
   <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="ed3ddf55e61b56ffe4b57b7fa66ff8c126e7f8da" upstream="androidx-jetpad-test-release" />
 
   
   <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="e6a2faad27dc336df0f1905efbbbb39f7a13460c" upstream="androidx-jetpad-test-release" />
 
-  <project path="prebuilts/androidx/android-cli" name="platform/prebuilts/androidx/android-cli" clone-depth="1" revision="2fcdc23f503bfdfcd42000c5c4a00c84d4a62ef6" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/android-cli" name="platform/prebuilts/androidx/android-cli" clone-depth="1" revision="a6b7b35e528f689823ec183b973295760739c872" upstream="androidx-jetpad-test-release" />
   <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="ea3f048ece4ae89f179a674f094e5f9a43c5a7d9" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="8000c21d4be483a297acc40f6abedbc294e71d8c" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="1f90f10d1103a6a450281c6a6bccbe82d9b1fd7b" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="1b79426d0e5b21c4876f245161d2071ca6050535" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="83b89c09f95f5800cef3e5416eaedacc00bd3bde" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="ef1373abbfc753b50ef344ebd88a3b3a6130a35b" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="f00c9b86f6496163c8b44db901db9fb7ee59c987" upstream="androidx-jetpad-test-release" />
   <project path="prebuilts/androidx/credentials" name="platform/prebuilts/androidx/credentials" clone-depth="1" revision="02b5cc5d485d57eda74e645fb0bfb583fbd89063" upstream="androidx-jetpad-test-release" />
   <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="5e4a2a550b5fc5353523e0f2724a6bfd3f5a459d" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="a31ac20fab0238bc728ef077b6815e8e35190b5c" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="a51b7de04a3deb9d4656aebac6c9c8f4984aed9d" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="3f4d936d738598c3bb8e99c6fb7a221d88c6f25d" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="98aaa462c0b9d10ef85235bcd16c9196331a1bc1" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="1fa4df6f4782da4ff0c85b0b498d74cd540c060a" upstream="androidx-jetpad-test-release" />
   <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="c82f7ad7993194b036cb677c39594bddeaa17790" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="be55a0e88e581ae123da9919c274fb1f1c67b52c" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="6afe38adad93f4237c912154f66f08490741a8f4" upstream="androidx-jetpad-test-release" />
 
   
   
-  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="ae7c2322954c33331cea10b965a705a8e8957075" upstream="androidx-jetpad-test-release" />
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="2b51ffa4d12d71402c6ef4127830a2c7218c1c75" upstream="androidx-jetpad-test-release" />
   
   <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="1144cbbe07e423c1c563499cc3eb137ebca1cb37" upstream="androidx-jetpad-test-release" />
   <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="1860aacfb4b35573cc4e6d45d554c94f91781ee1" upstream="androidx-jetpad-test-release" />
@@ -92,15 +92,15 @@
   
   
   <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="50e2c7b325241c2fc6a5b01b60faf0ef9b4e9a94" upstream="androidx-jetpad-test-release" />
-  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" clone-depth="1" revision="84847764ced186312db3a1378135018059ce94de" upstream="androidx-jetpad-test-release" />
+  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" clone-depth="1" revision="f631df18493c9808f491a56b8c2792c5ae9f1fd1" upstream="androidx-jetpad-test-release" />
 
   
-  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="c78d9a7ca6b3b856848a6725ca0b046e23a3671e" upstream="androidx-jetpad-test-release" />
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="3bbd440c057fad1b689bf7104ebf8f6419f09a5e" upstream="androidx-jetpad-test-release" />
 
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="4c14c05f86f98107c9b5c56db5df1412258c0f9b" upstream="androidx-jetpad-test-release">
+  <project path="frameworks/support" name="platform/frameworks/support" revision="0212d58cac79c8fbb18a79499ab91cffe1045eee" upstream="androidx-jetpad-test-release">
     <linkfile src=".agents" dest=".agents" />
     <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
   </project>
