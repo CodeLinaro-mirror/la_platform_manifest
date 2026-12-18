@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/"/>
-  <default revision="refs/tags/studio-2026.2.3-rc02" remote="aosp" sync-j="4"/>
-  <superproject name="platform/superproject" remote="aosp" revision="studio-2026.2.3-rc02"/>
+  <default revision="refs/tags/studio-2026.3.1-alpha03" remote="aosp" sync-j="4"/>
+  <superproject name="platform/superproject" remote="aosp" revision="studio-2026.3.1-alpha03"/>
   <contactinfo bugurl="go/repo-bug"/>
   <project path="build/bazel" name="platform/build/bazel"/>
   <project path="external/android/system/logging" name="platform/system/logging" clone-depth="1"/>
@@ -13,21 +13,22 @@
   <project path="external/googletest" name="platform/external/googletest"/>
   <project path="external/intellij-plugins" name="platform/external/intellij-plugins"/>
   <project path="external/jarjar" name="platform/external/jarjar"/>
-  <project path="tools/vendor/redhat-developer/lsp4ij" name="platform/external/redhat-developer/lsp4ij"/>
   <project path="external/jetbrains/kotlin" name="platform/external/jetbrains/kotlin"/>
   <project path="external/nanopb-c" name="platform/external/nanopb-c"/>
   <project path="external/python/absl-py" name="platform/external/python/absl-py"/>
-  <project path="external/gradle-profiler" name="platform/external/gradle-profiler"/>
   <project path="frameworks/layoutlib" name="platform/frameworks/layoutlib" clone-depth="1" groups="notdefault,layoutlib"/>
   <project path="hardware/google/aemu" name="platform/hardware/google/aemu" />
   <project path="prebuilts/bazel/darwin-x86_64" name="platform/prebuilts/bazel/darwin-x86_64" clone-depth="1" groups="notdefault,platform-darwin"/>
+  <project path="prebuilts/bazel/linux-arm64" name="platform/prebuilts/bazel/linux-arm64" clone-depth="1" groups="notdefault,platform-linux"/>
   <project path="prebuilts/bazel/linux-x86_64" name="platform/prebuilts/bazel/linux-x86_64" clone-depth="1" groups="notdefault,platform-linux"/>
   <project path="prebuilts/bazel/windows-x86_64" name="platform/prebuilts/bazel/windows-x86_64" clone-depth="1" groups="notdefault,platform-windows"/>
   <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" clone-depth="1" groups="notdefault,platform-darwin"/>
+  <project path="prebuilts/clang/host/linux-arm64" name="platform/prebuilts/clang/host/linux-arm64" clone-depth="1" groups="notdefault,platform-linux"/>
   <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" clone-depth="1" groups="notdefault,platform-linux"/>
   <project path="prebuilts/clang/host/windows-x86" name="platform/prebuilts/clang/host/windows-x86" clone-depth="1" groups="notdefault,platform-windows"/>
   <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" clone-depth="1" groups="notdefault,platform-linux"/>
   <project path="prebuilts/python/darwin-x86" name="platform/prebuilts/python/darwin-x86" clone-depth="1"/>
+  <project path="prebuilts/python/linux-arm64" name="platform/prebuilts/python/linux-arm64" clone-depth="1"/>
   <project path="prebuilts/python/linux-x86" name="platform/prebuilts/python/linux-x86" clone-depth="1"/>
   <project path="prebuilts/python/windows-x86" name="platform/prebuilts/python/windows-x86" clone-depth="1"/>
   <project path="prebuilts/r8" name="platform/prebuilts/r8" clone-depth="1"/>
