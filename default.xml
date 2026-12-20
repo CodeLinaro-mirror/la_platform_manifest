@@ -4,7 +4,7 @@
   <default revision="android15-tests-release" remote="aosp" sync-j="4" />
 
   <contactinfo bugurl="go/repo-bug" />
-  <project path="build/make" name="platform/build" groups="pdk" revision="bf9e3cc608d6a2a15438b6f009dab6cd53a355ce" upstream="android15-tests-release">
+  <project path="build/make" name="platform/build" groups="pdk" revision="81970747eb34c0e451dcdd5f36eca2567243ae8c" upstream="android15-tests-release">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -164,7 +164,7 @@
   <project path="external/compiler-rt" name="platform/external/compiler-rt" groups="pdk" revision="bbd7cfe213ffa109e98ea8621f66c85f8ed95949" upstream="android15-tests-release" />
   <project path="external/ComputeLibrary" name="platform/external/ComputeLibrary" groups="pdk-lassen,pdk-gs-arm" revision="943f039b153b795f15baf0344dfbdff8e134fb26" upstream="android15-tests-release" />
   <project path="external/connectedappssdk" name="platform/external/connectedappssdk" groups="pdk" revision="ac09cd3299ca5d435a116223d305d5333795e89e" upstream="android15-tests-release" />
-  <project path="external/conscrypt" name="platform/external/conscrypt" groups="pdk" revision="5e33740d0b1fb097ce305639bcec0c970ed91f18" upstream="android15-tests-release" />
+  <project path="external/conscrypt" name="platform/external/conscrypt" groups="pdk" revision="7771edeb8addfa8afcb78ff80d09cd6d66650daa" upstream="android15-tests-release" />
   <project path="external/cpu_features" name="platform/external/cpu_features" groups="pdk" revision="eca53ba6d2e951e174b64682eaf56a36b8204c89" upstream="android15-tests-release" />
   <project path="external/cpuinfo" name="platform/external/cpuinfo" groups="pdk" revision="8b7f948aaf41abb32f7afb8fd45d6a9edced63e7" upstream="android15-tests-release" />
   <project path="external/crcalc" name="platform/external/crcalc" groups="pdk" revision="a164e4c8ceb68d2ed98bfa4453ac24556007d537" upstream="android15-tests-release" />
@@ -1156,7 +1156,7 @@
   <project path="packages/modules/HealthFitness" name="platform/packages/modules/HealthFitness" groups="pdk-cw-fs,pdk-fs" revision="9fbb6b532dcff83122ed1f2755348e7b67653f6a" upstream="android15-tests-release" />
   <project path="packages/modules/ImsMedia" name="platform/packages/modules/ImsMedia" groups="pdk" revision="f6ffe4612d6ca0db7d406afc460cc07c81beb188" upstream="android15-tests-release" />
   <project path="packages/modules/IntentResolver" name="platform/packages/modules/IntentResolver" groups="pdk,sysui-studio" revision="8d6c627a3cde9a5c2d50928be8c1b0841c9a8f60" upstream="android15-tests-release" />
-  <project path="packages/modules/IPsec" name="platform/packages/modules/IPsec" groups="pdk" revision="6b17bbcb3386b5d71b0feebfa07e2ea7b9eddb2f" upstream="android15-tests-release" />
+  <project path="packages/modules/IPsec" name="platform/packages/modules/IPsec" groups="pdk" revision="d0f01248eda14b4a1fe93ca5fad53d489255b598" upstream="android15-tests-release" />
   <project path="packages/modules/DnsResolver" name="platform/packages/modules/DnsResolver" groups="pdk-cw-fs,pdk-fs" revision="5f5d7bd759d7f60e4fc21024534e6a21a556e80f" upstream="android15-tests-release" />
   <project path="packages/modules/Media" name="platform/packages/modules/Media" groups="pdk" revision="e41e61328e0632c108ebc81e75e3187227933560" upstream="android15-tests-release" />
   <project path="packages/modules/ModuleMetadata" name="platform/packages/modules/ModuleMetadata" groups="pdk" revision="6401c153e0e9dcc54d99995abe7f5efc65d90f73" upstream="android15-tests-release" />
