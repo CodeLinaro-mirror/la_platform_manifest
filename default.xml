@@ -5,7 +5,7 @@
 
   <contactinfo bugurl="go/repo-bug" />
   
-  <project path="build/make" name="platform/build" revision="0d39b8cb2b32e7691ea895a7ec421ede6735d698" groups="pdk" upstream="android13-tests-release">
+  <project path="build/make" name="platform/build" revision="5a9efb1053515512cb6ba0c912b710dce1c375c2" groups="pdk" upstream="android13-tests-release">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -29,7 +29,7 @@
   <project path="bionic" name="platform/bionic" revision="1242e0c210ed5bf0d5e7b0fca9a453745c94ea8e" groups="pdk" upstream="android13-tests-release" />
   <project path="bootable/recovery" name="platform/bootable/recovery" groups="pdk" revision="d0ab6ef7da71a0da47bee0b408dc8c1cf625b283" upstream="android13-tests-release" />
   <project path="bootable/libbootloader" name="platform/bootable/libbootloader" revision="c89ecef9d9c6a8fe370a3b17e0456a156ff9b9c1" groups="vts,pdk" upstream="android13-tests-release" />
-  <project path="cts" name="platform/cts" revision="0342d27d8d408f43ce64cf1d1beaedbe2d13a063" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
+  <project path="cts" name="platform/cts" revision="da5cef8c4710824d81287ad7d709501b1872a411" groups="cts,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
   <project path="dalvik" name="platform/dalvik" groups="pdk-cw-fs,pdk-fs" revision="63a409550581d053b55cb4ad2e9caba456ad5030" upstream="android13-tests-release" />
   <project path="developers/build" name="platform/developers/build" groups="developers,pdk" revision="9b775d9249f019055622bfa5549d12de8cac8f5c" upstream="android13-tests-release" />
   <project path="developers/demos" name="platform/developers/demos" groups="developers" revision="03814c35b8ee0a1284c667556260124d97466b28" upstream="android13-tests-release" />
@@ -142,7 +142,7 @@
   <project path="external/compiler-rt" name="platform/external/compiler-rt" groups="pdk" revision="d5b15e974c1d81e8614bd2ed14cf5d2a91afbc20" upstream="android13-tests-release" />
   <project path="external/ComputeLibrary" name="platform/external/ComputeLibrary" groups="pdk-lassen,pdk-gs-arm" revision="18e8d09736dfbb6c44a7f767d8d17a0eef677c12" upstream="android13-tests-release" />
   <project path="external/connectedappssdk" name="platform/external/connectedappssdk" revision="029619e4b94fef807591715e4cf30a5286f8342a" groups="pdk" upstream="android13-tests-release" />
-  <project path="external/conscrypt" name="platform/external/conscrypt" revision="7c0400e2c982ba522d6d8031ee5867f9d0e57419" groups="pdk" upstream="android13-tests-release" />
+  <project path="external/conscrypt" name="platform/external/conscrypt" revision="089c182db3125c6655e18eecee322b7d4afc2762" groups="pdk" upstream="android13-tests-release" />
   <project path="external/cpu_features" name="platform/external/cpu_features" groups="pdk" revision="c6d59408cd52eb0125ac9b61f89e38d7b019ca4b" upstream="android13-tests-release" />
   <project path="external/cpuinfo" name="platform/external/cpuinfo" groups="pdk" revision="f1200f772563c0695067d89122e49777897fff79" upstream="android13-tests-release" />
   <project path="external/crcalc" name="platform/external/crcalc" groups="pdk" revision="9a72cc6460d90c200f4d86f77b486327797d0e6a" upstream="android13-tests-release" />
@@ -866,7 +866,7 @@
   <project path="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" name="kernel/prebuilts/common-modules/virtual-device/mainline/arm64" groups="pdk" clone-depth="1" revision="2852f76c208e7957889f93fc397c828eeaf3f2ad" upstream="android13-tests-release" />
   <project path="kernel/prebuilts/common-modules/virtual-device/mainline/x86-64" name="kernel/prebuilts/common-modules/virtual-device/mainline/x86-64" groups="pdk" clone-depth="1" revision="3795dd221857fd0285641e8dd1b5b4a9908bfb59" upstream="android13-tests-release" />
   <project path="kernel/tests" name="kernel/tests" revision="b9495198805b6d4cb5e12bc1c5fbcc597d68e176" groups="vts,pdk" upstream="android13-tests-release" />
-  <project path="libcore" name="platform/libcore" revision="f3027fbb51656b56b0b731cb22d1aac853320756" groups="pdk" upstream="android13-tests-release" />
+  <project path="libcore" name="platform/libcore" revision="8d6c8d91597e885f0669d4cfe813473af538448a" groups="pdk" upstream="android13-tests-release" />
   <project path="libnativehelper" name="platform/libnativehelper" groups="pdk" revision="36714bb795afd3b9135997a6a5b8ba10c24248d9" upstream="android13-tests-release" />
   <project path="packages/apps/BasicSmsReceiver" name="platform/packages/apps/BasicSmsReceiver" groups="pdk-cw-fs,pdk-fs" revision="982a6457a179d6fd542ded535c8f0f6d211290a2" upstream="android13-tests-release" />
   <project path="packages/apps/Browser2" name="platform/packages/apps/Browser2" groups="pdk-fs" revision="1b9917ac0f6c12bb8ce6a7510d97c22d02af94c2" upstream="android13-tests-release" />
@@ -1159,7 +1159,7 @@
   <project path="tools/test/graphicsbenchmark" name="platform/tools/test/graphicsbenchmark" groups="pdk" revision="9cc30085448aae580f22fbf667b92c26d1d6c1e9" upstream="android13-tests-release" />
   <project path="tools/test/mobly_snippets" name="platform/tools/test/mobly_snippets" groups="pdk" revision="6e63c5f44a5bf539fbe8541e6173612cc3d93900" upstream="android13-tests-release" />
   <project path="tools/test/openhst" name="platform/tools/test/openhst" groups="tools" revision="c6561c031e84f98d0937203393ac8e0c320625ed" upstream="android13-tests-release" />
-  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="ad5ba188c185a8d1924704028b801a4a0232c390" groups="pdk,tradefed" clone-depth="1" upstream="android13-tests-release" />
+  <project path="tools/tradefederation/prebuilts" name="platform/tools/tradefederation/prebuilts" revision="9c84f773fd83eb83fa657c5760ac2a968e282fb5" groups="pdk,tradefed" clone-depth="1" upstream="android13-tests-release" />
   <project path="tools/treble" name="platform/tools/treble" groups="tools,pdk" revision="435b6c5d3d5b713a9fd54ce83d0415aafc147998" upstream="android13-tests-release" />
   <project path="tools/trebuchet" name="platform/tools/trebuchet" revision="6facfdc3ab993fdae0c973e93794ac2e9850cf0c" groups="tools,cts,pdk,pdk-cw-fs,pdk-fs" upstream="android13-tests-release" />
   
