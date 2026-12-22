@@ -1,102 +1,109 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-exifinterface-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="ff6d6ab7ccb33f6f197828b61983ac668d26ee8e" upstream="androidx-exifinterface-release" />
+  <project path="build/make" name="platform/build" revision="576402e1e378fa1dcad47a127fc5b9683d07b7a4" upstream="androidx-exifinterface-release" />
 
   
   
   <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-exifinterface-release" />
-  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="a3db9c665ae88eeae07653f27d65a2eb31ee2b54" upstream="androidx-exifinterface-release" />
-  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="2b848b0d99124e554c66eddfe044887cfe32940e" upstream="androidx-exifinterface-release" />
-  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="241063e518bc437003bfee383e474f818b865eef" upstream="androidx-exifinterface-release" />
-  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="8908755ae02efc7435ddbd7a77bccbe51b281262" upstream="androidx-exifinterface-release" />
-  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="ea82b873876703f67948107f0d59691cea51ebd0" upstream="androidx-exifinterface-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="7835fae5d04ea0bdcb1eddda4a6cd63d1d2b33d6" upstream="androidx-exifinterface-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="ba3d9d73d4298cabea469cea7ea7ba3f5a063519" upstream="androidx-exifinterface-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="55736a1f1fa76f866264a84af166824679a0122d" upstream="androidx-exifinterface-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="e954007703aaf1ef30514c6bd9248247d8e0d763" upstream="androidx-exifinterface-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="daf1960f63925d7be40548ff3e4e0f80505d049e" upstream="androidx-exifinterface-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="9df7be6ac98c050db9afb586fb8941c5c8718fb3" upstream="androidx-exifinterface-release" />
+  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="9a3c629ea34ff2fd51ac9fed143daa10e7c02cc6" upstream="androidx-exifinterface-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="e804bb8125777fb970dcd8c696229dad3a374204" upstream="androidx-exifinterface-release" />
 
   
-  <project path="external/compose-hero-benchmarks/poxedex-compose" name="platform/external/compose-hero-benchmarks/poxedex-compose" clone-depth="1" revision="8be7e43f34ce289dc73c5f70d376546f253770e1" upstream="androidx-exifinterface-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-compose" name="platform/external/compose-hero-benchmarks/pokedex-compose" clone-depth="1" revision="dd1a7cf7c4ca096f89cfb86981e2458c5a50f8ae" upstream="androidx-exifinterface-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="c02d7f678f63fbbf08e2df78dd753f7c9e438e1a" upstream="androidx-exifinterface-release" />
 
   
-  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="25a155a80c47b97529b83eec19d9a0a57cb8c5ce" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="e9b83d12f0a03460a7cfc490cad9ee897bc2f982" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="69dcddb83a16b7bd30ad02ab120027fb9a8b2688" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="fc3fd63751b5b6e9e24827dc99d6235c5a54015b" upstream="androidx-exifinterface-release" />
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="c7a0930a1ff0fe3325e5730967d4b0135fcd6a02" upstream="androidx-exifinterface-release" />
+
+  <project path="prebuilts/androidx/android-cli" name="platform/prebuilts/androidx/android-cli" clone-depth="1" revision="98751fd718407c75e614377496d85736d1ed70fa" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="a0274233eb09dfc1bf69be0784c9ea7b00fd5f0e" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="0907088cd14277f58f456f0c7605f9063bb80d09" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="98fc90972229110978fd8e715952e52cf34796f1" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="4d0f899e566493343638b1628bdff4f1fe9a65c4" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/credentials" name="platform/prebuilts/androidx/credentials" clone-depth="1" revision="02b5cc5d485d57eda74e645fb0bfb583fbd89063" upstream="androidx-exifinterface-release" />
   <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="0e68fe542d74dce933e02ac7bafb4c3c9771180d" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="b3482a4f965003b6ce024157df52eb5f3f4bdba2" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="58a4b883df2016383aaa93099aaf07b22832ebff" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="32629f9af9a9beb8b9ec3d43eae8e55abfd1bfbb" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="efe7fb62c93f085ceecea8b211994ee929c69e33" upstream="androidx-exifinterface-release" />
-  
-  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="5bcfe68ed57d4507f6ccc037e588e8ca779f4088" upstream="androidx-exifinterface-release" />
-  <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="2a7a122b5c5b145a9e967b69ed8c3b02f8514f73" upstream="androidx-exifinterface-release" />
-  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="817f5ad876a58caa7deab384d0f885de26b384b3" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="db9c6ea4dc0e9eb15f6f6fee8f18f09f3a5b122d" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="e40e341a5d7cd001e1c1f6e74732a53fc7121ed7" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="1cbab116767a991d7d90aeed445fd071a9131ca8" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="c82f7ad7993194b036cb677c39594bddeaa17790" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="dbf5e3136a48ed4fd3b2ee14cb89a805c7a30c79" upstream="androidx-exifinterface-release" />
 
   
   
-  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="c9814240bffb344076867338413fdc981234c24f" upstream="androidx-exifinterface-release" />
-  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="1d21bcd6ce9ea91c97060bb0d05e478554d5ad1a" upstream="androidx-exifinterface-release" />
-  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="60f7c64b7a22a30065e034ac1ed9e5bdc0d47c68" upstream="androidx-exifinterface-release" />
-  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="d212b716eb682c6c6cf7a4214ab5ab817074c165" upstream="androidx-exifinterface-release" />
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="9d16732077eb5baebb706f232bf2c325fa44ae28" upstream="androidx-exifinterface-release" />
   
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="cfeac1a4a4d57385bfc02383a80166c2e53d2978" upstream="androidx-exifinterface-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="d051c2f8a42518dad90903494bf822333aa5dfd0" upstream="androidx-exifinterface-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="c39bf4e008efe2dafe4a37b46e4dd559540a7978" upstream="androidx-exifinterface-release" />
   
   <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="9eb212a6988757e5f3c38ae2bf73ec246934e0af" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="645a7339a4d59d46aa57f89dd70eeed02d88cacc" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="3fc9c394dc7c31e69ca6d8026ac134d94a88a88f" upstream="androidx-exifinterface-release" />
 
 
   
   
-  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="5401372eeb6c88e6066b9495c4700e8acf6d34d2" upstream="androidx-exifinterface-release" />
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="e93fc17143be9eb74dc4f45517e1ce851f7fcb7d" upstream="androidx-exifinterface-release" />
 
   
-  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="299e3a1c64506a958c4c487377a9c196b69e3edb" upstream="androidx-exifinterface-release">
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="589770aada571e89ac676d27099c6b815288f080" upstream="androidx-exifinterface-release">
     <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
   </project>
-  <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="dc3f885ebe8ddc75bd9cf2d567eef4d1ed433a09" upstream="androidx-exifinterface-release">
+  <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="71f29a009925c793a98606ec678e3692a6b1d744" upstream="androidx-exifinterface-release">
     <linkfile src="." dest="prebuilts/fullsdk-linux/sources" />
   </project>
 
   
-  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="7540faf0c99f587e09526916f2663bc0342c0724" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="789a57ff294e5775555b2dea13523508425e9f75" upstream="androidx-exifinterface-release" />
   <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="0962dc18ca71280e8ad7b7572743041d7151832a" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="f4abf66fabdcd41abba0e36561342a1f6ab8089c" upstream="androidx-exifinterface-release" />
   <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-exifinterface-release" />
 
   
-  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="5d7b781b0367b83e6249396cbd4f9fab0a5313f0" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="3897e28ba436f04b72e563eedbaa4e293069376f" upstream="androidx-exifinterface-release" />
   <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="c222f61337b3106cc1c34b14da6dcd76189af560" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="b67f7d49ade8c617ebc71dce6e5f42bf8144cc79" upstream="androidx-exifinterface-release" />
   <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-exifinterface-release" />
 
 
   
   
-  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" clone-depth="1" groups="notdefault,platform-darwin" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" revision="df215db73635e42d81122316cdb61f27ba7be40e" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-exifinterface-release">
+  <project path="prebuilts/fullsdk-darwin/ndk/30.0.16248370" name="toolchain/prebuilts/ndk-darwin/r30" clone-depth="1" groups="notdefault,platform-darwin" revision="0a1d5ed939c42a7bf50e8a7889b783e55471c65b" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="df215db73635e42d81122316cdb61f27ba7be40e" upstream="androidx-exifinterface-release">
     <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
   </project>
-  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" revision="f321e197944c19d273cec788b9a3e8ca94331248" groups="notdefault,platform-darwin" clone-depth="1" upstream="androidx-exifinterface-release">
+  <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="ac64f93a76c19221b2c08e1a015bba11d626400a" upstream="androidx-exifinterface-release">
     <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
   </project>
-  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" revision="77eba0d553f8f58557f99fa98f327eb5f46e0c8c" clone-depth="1" groups="notdefault,platform-linux" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" revision="c92da557a64a44e75a21880a5dae03317b594f0c" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-exifinterface-release">
+  <project path="prebuilts/fullsdk-linux/ndk/30.0.16248370" name="toolchain/prebuilts/ndk/r30" clone-depth="1" groups="notdefault,platform-linux" revision="92537cd408ece74f1a3d0fe608932c14221e796e" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="c92da557a64a44e75a21880a5dae03317b594f0c" upstream="androidx-exifinterface-release">
     <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
   </project>
-  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" revision="8a10824f74fe0e22af9bf314a837f5b70e2bb67f" groups="notdefault,platform-linux" clone-depth="1" upstream="androidx-exifinterface-release">
+  <project path="prebuilts/fullsdk-linux/ninja" name="platform/prebuilts/ninja/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="e3bcf39043f9592cb9db221302f50a5c973fb0a2" upstream="androidx-exifinterface-release">
     <linkfile src="ninja" dest="prebuilts/fullsdk-linux/native-build-tools/bin/ninja" />
   </project>
+
   
   
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="1230a5fc6b659d48d187c31879070a0f27d0e89b" upstream="androidx-exifinterface-release" />
+  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" clone-depth="1" revision="5d4b5f446ffbe08b81351d48b3b3f83aa592bb36" upstream="androidx-exifinterface-release" />
+
   
-  <project path="prebuilts/jdk/jdk17" name="platform/prebuilts/jdk/jdk17" revision="f6e0a88cff84fd57741fc671208ba0326f036c8e" clone-depth="1" upstream="androidx-exifinterface-release" />
-  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" revision="74744435645bc33cfbeb3187d1550ded2f61a55f" clone-depth="1" upstream="androidx-exifinterface-release" />
-  
-  
-  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="da8ec87535291f9da54276e1c2e02f6cc4af7321" upstream="androidx-exifinterface-release" />
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="8266bb3edbb7382bf5f741ab2c0935fc0a606cb7" upstream="androidx-exifinterface-release" />
 
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="68ebfa7071e3aace695af9332e7b0193a45f5d53" upstream="androidx-exifinterface-release" />
+  <project path="frameworks/support" name="platform/frameworks/support" revision="4079558edc9eaa568dca9cd3dfda2b8b4115facf" upstream="androidx-exifinterface-release">
+    <linkfile src=".agents" dest=".agents" />
+    <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
+  </project>
   
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
